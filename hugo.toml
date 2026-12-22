@@ -31,8 +31,3 @@ theme = "PaperMod"
   name = "Проекты"
   url = "/projects/"
   weight = 3
-
-[[menu.main]]
-  name = "JSFuck Decoder"
-  url = "/tools/jsfuck/"
-  weight = 5
